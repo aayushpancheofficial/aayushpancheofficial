@@ -61,21 +61,19 @@
 
 
 ### About Me
+
+<img align="right" width="200" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
+
 - Currently living in Raipur, Chhattisgarh
 - B.Tech CSE student passionate about Web Development & AI
 - Currently learning C++, React, Node.js & Backend Development
 - Interested in creative coding, animations, and building cool projects
 - Sharing my learning journey and growing through real-world projects
 - Dreaming big, learning every day, and building something meaningful.
-<p align="center">
-  <a href="https://www.linkedin.com/in/aayushpanche2005/"><img src="https://skillicons.dev/icons?i=linkedin" width="35"></a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/iam_aayush005"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="35"></a>
-  &nbsp;&nbsp;
-<a href="https://aayushpanche.vercel.app">
-  <img src="https://cdn.simpleicons.org/googlechrome/FFFFFF" width="35" alt="Portfolio">
-</a>
-</p>
+
+<br clear="right"/>
+
+
 
 
 <p align="center">
