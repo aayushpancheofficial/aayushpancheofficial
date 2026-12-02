@@ -62,7 +62,7 @@
 
 ### About Me
 
-<img align="right" width="200" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
+<img align="right" width="220" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
 
 - Currently living in Raipur, Chhattisgarh
 - B.Tech CSE student passionate about Web Development & AI
@@ -70,6 +70,12 @@
 - Interested in creative coding, animations, and building cool projects
 - Sharing my learning journey and growing through real-world projects
 - Dreaming big, learning every day, and building something meaningful.
+
+#### 🎯 Current Focus & Vibes
+- **Building:** Full-Stack MERN Applications & Interactive UIs
+- **Practicing:** Data Structures & Algorithms (DSA) in C++
+- **Exploring:** Generative AI, NLP & Creative Web Animations
+- **Fun Fact:** Always down for badminton, basketball, or anime after coding sessions
 
 <br clear="right"/>
 
