@@ -59,12 +59,12 @@
 
 </div>
 
-
+---
 <h3>
-  <img src="./gif/itachi.gif" width="80" alt="dragon" align="absmiddle" /> 
+  <img src="./gif/itachi.gif" width="70" alt="dragon" align="absmiddle" /> 
   About Me
 </h3>
-<img align="right" width="220" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
+<img align="right" width="210" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
 
 - Currently living in Raipur, Chhattisgarh
 - B.Tech CSE student passionate about Web Development & AI
@@ -82,7 +82,7 @@
 <br clear="right"/>
 
 
-
+---
 
 <p align="center">
   <img src="./gif/under-construction.gif" alt="Under construction">
