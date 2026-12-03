@@ -5,27 +5,35 @@
 
 ---
 <div align="center">
-  <h2>
-    <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
-    &nbsp; ⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ &nbsp;
-    <img src="./gif/ezgif.com-rotate.gif" width="85" alt="dragon" align="absmiddle" />
-  </h2>
+  <table>
+    <tr>
+      <td colspan="3" align="center">
+        <h2>
+          <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
+          &nbsp; ⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ &nbsp;
+          <img src="./gif/ezgif.com-rotate.gif" width="85" alt="dragon" align="absmiddle" />
+        </h2>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" width="180">
+        <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" />
+      </td>
+      <td align="center" valign="middle" width="440">
+        <h3>
+          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
+          &nbsp; 💻 Software Developer &nbsp;
+          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
+        </h3>
+        <p>Building things, breaking things, and learning every day.</p>
+        <p><strong>CODE · LEARN · AI</strong></p>
+      </td>
+      <td align="center" valign="middle" width="200">
+        <img src="https://github.com/user-attachments/assets/dcbbc82e-c7e4-44b8-bba9-9069b592b80a" alt="side-gif" width="180" />
+      </td>
+    </tr>
+  </table>
 </div>
-
-<p align="center">
-  <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" align="left" />
-  <img src="https://github.com/user-attachments/assets/dcbbc82e-c7e4-44b8-bba9-9069b592b80a" alt="side-gif" width="260" align="right" />
-  <br />
-  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="30" align="absmiddle" />
-  <strong>💻 Software Developer</strong>
-  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="30" align="absmiddle" />
-  <br />
-  <sub>Building things, breaking things, and learning every day.</sub>
-  <br />
-  <strong>CODE · LEARN · AI</strong>
-</p>
-
-<br clear="both" />
 
 ---
 
