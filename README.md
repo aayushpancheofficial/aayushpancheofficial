@@ -62,7 +62,7 @@
 ---
 <h3>
   <img src="./gif/itachi.gif" width="70" alt="dragon" align="absmiddle" /> 
-  About Me
+✨ 𝒜𝒷𝑜𝓊𝓉 𝑀𝑒 ✨
 </h3>
 <img align="right" width="210" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
 
