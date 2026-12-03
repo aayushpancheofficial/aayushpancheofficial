@@ -1,16 +1,16 @@
 <!--- Banner --->
 <p align="center">
-  <img width="785" height="270" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
+  <img width="790" height="270" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
 </p>
 <div align="center">
   <table>
     <tr>
       <td colspan="3" align="center">
-        <p>
+        <h3>
           <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
-          &nbsp; <strong><font size="5">⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️</font></strong> &nbsp;
+          &nbsp; ⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ &nbsp;
           <img src="./gif/ezgif.com-rotate.gif" width="85" alt="dragon" align="absmiddle" />
-        </p>
+        </h3>
       </td>
     </tr>
     <tr>
@@ -18,11 +18,11 @@
         <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" />
       </td>
       <td align="center" valign="middle" width="440">
-        <h3>
+        <h4>
           <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
           &nbsp; 💻 Software Developer &nbsp;
           <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
-        </h3>
+        </h4>
         <p>Building things, breaking things, and learning every day.</p>
         <p><strong>CODE · LEARN · AI</strong></p>
       </td>
@@ -32,7 +32,6 @@
     </tr>
   </table>
 </div>
-
 
 <h3>
   <img src="./gif/itachi.gif" width="70" alt="itachi" align="absmiddle" />
