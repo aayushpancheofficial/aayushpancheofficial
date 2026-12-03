@@ -66,6 +66,32 @@
 
 ---
 
+
+<h3>
+  ⚡ 𝓖𝓲𝓽𝓗𝓾𝓫 𝓐𝓬𝓽𝓲𝓿𝓲𝓽𝔂 & 𝓢𝓽𝓪𝓽𝓼
+</h3>
+
+<div align="center">
+  <!-- GitHub Stats & Top Languages (Working Mirror + Summary Cards) -->
+  <p>
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aayushpancheofficial&theme=github_dark" alt="GitHub Stats" />
+    &nbsp;
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aayushpancheofficial&theme=github_dark" alt="Top Languages" />
+  </p>
+
+  <!-- Contribution Streak (Already Working!) -->
+  <p>
+    <img src="https://streak-stats.demolab.com?user=aayushpancheofficial&hide_border=true&background=0d1117&border=30363d&stroke=ff4d4d&ring=ff4d4d&fire=ff4d4d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d4d&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+  </p>
+
+  <!-- Contribution Activity Snake / Graph -->
+  <p>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aayushpancheofficial&theme=github_dark" alt="Contribution Graph" />
+  </p>
+</div>
+
+---
+
 <p align="center">
   <img src="./gif/under-construction.gif" alt="Under construction" />
 </p>
