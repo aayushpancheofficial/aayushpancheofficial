@@ -1,6 +1,11 @@
 <!--- Banner --->
 <p align="center">
-  <img width="790" height="270" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
+  <img
+    src="https://github.com/user-attachments/assets/9984c2ff-5fe7-4cb5-82e2-05ec5fc2caf4"
+    alt="Tech"
+    width="940"
+    height="300"
+  />
 </p>
 <div align="center">
   <table>
