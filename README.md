@@ -1,12 +1,9 @@
 <!--- Banner --->
 <p align="center">
-  <img width="700" height="281" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/a68c09c6-a368-4281-b88a-c5ff3205bf2b" />
-</p>
-
-<p align="center">
   <img width="700" height="281" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
 </p>
 
+---
 <div align="center">
   <h2>
     <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
@@ -15,19 +12,20 @@
   </h2>
 </div>
 
-<img align="left" src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" />
+<p align="center">
+  <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="145" align="left" />
+  <img src="https://github.com/user-attachments/assets/dcbbc82e-c7e4-44b8-bba9-9069b592b80a" alt="side-gif" width="210" align="right" />
+  <br />
+  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="32" align="absmiddle" />
+  <strong>💻 Software Developer</strong>
+  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="32" align="absmiddle" />
+  <br /><br />
+  Building things, breaking things, and learning every day.
+  <br /><br />
+  <strong>CODE · LEARN · AI</strong>
+</p>
 
-<div align="center">
-  <h3>
-    <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
-    &nbsp; 💻 Software Developer &nbsp;
-    <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
-  </h3>
-  <p>Building things, breaking things, and learning every day.</p>
-  <p><strong>CODE · LEARN · AI</strong></p>
-</div>
-
-<br clear="left" />
+<br clear="both" />
 
 ---
 
