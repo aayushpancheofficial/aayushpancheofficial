@@ -1,33 +1,33 @@
 <!--- Banner --->
 <p align="center">
- <img width="700" height="281" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
+  <img width="700" height="281" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/a68c09c6-a368-4281-b88a-c5ff3205bf2b" />
 </p>
 
----
-<!--- Profile Card --->
+<p align="center">
+  <img width="700" height="281" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
+</p>
+
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" />
-      </td>
-      <td align="center" valign="middle">
-        <h2>
-          <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
-          &nbsp; ⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ &nbsp;
-          <img src="./gif/ezgif.com-rotate.gif" width="85" alt="dragon" align="absmiddle" />
-        </h2>
-        <h3>
-          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
-          &nbsp; 💻 Software Developer &nbsp;
-          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
-        </h3>
-        <p>Building things, breaking things, and learning every day.</p>
-        <p><strong>CODE · LEARN · AI</strong></p>
-      </td>
-    </tr>
-  </table>
+  <h2>
+    <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
+    &nbsp; ⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ &nbsp;
+    <img src="./gif/ezgif.com-rotate.gif" width="85" alt="dragon" align="absmiddle" />
+  </h2>
 </div>
+
+<img align="left" src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" />
+
+<div align="center">
+  <h3>
+    <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
+    &nbsp; 💻 Software Developer &nbsp;
+    <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
+  </h3>
+  <p>Building things, breaking things, and learning every day.</p>
+  <p><strong>CODE · LEARN · AI</strong></p>
+</div>
+
+<br clear="left" />
 
 ---
 
