@@ -6,11 +6,11 @@
   <table>
     <tr>
       <td colspan="3" align="center">
-        <h3>
-          <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
-          &nbsp; ⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ &nbsp;
-          <img src="./gif/ezgif.com-rotate.gif" width="85" alt="dragon" align="absmiddle" />
-        </h3>
+        <h1>
+          <img src="./gif/ezgif.com-crop%20(1).gif" width="80" alt="dragon" align="absmiddle" />
+          &nbsp; ⚔️ 𝓘 𝓪𝓶 𝓐𝓪𝔂𝓾𝓼𝓱 ⚔️ &nbsp;
+          <img src="./gif/ezgif.com-rotate.gif" width="80" alt="dragon" align="absmiddle" />
+        </h1>
       </td>
     </tr>
     <tr>
@@ -18,11 +18,11 @@
         <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" />
       </td>
       <td align="center" valign="middle" width="440">
-        <h4>
-          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
+        <h3>
+          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="32" align="absmiddle" />
           &nbsp; 💻 Software Developer &nbsp;
-          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="35" align="absmiddle" />
-        </h4>
+          <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="32" align="absmiddle" />
+        </h3>
         <p>Building things, breaking things, and learning every day.</p>
         <p><strong>CODE · LEARN · AI</strong></p>
       </td>
