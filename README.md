@@ -1,18 +1,16 @@
 <!--- Banner --->
 <p align="center">
-  <img width="750" height="285" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
+  <img width="785" height="270" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
 </p>
-
----
 <div align="center">
   <table>
     <tr>
       <td colspan="3" align="center">
-        <h2>
+        <p>
           <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
-          &nbsp; ⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ &nbsp;
+          &nbsp; <strong><font size="5">⚔️ ℐ 𝒶𝓂 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️</font></strong> &nbsp;
           <img src="./gif/ezgif.com-rotate.gif" width="85" alt="dragon" align="absmiddle" />
-        </h2>
+        </p>
       </td>
     </tr>
     <tr>
@@ -35,7 +33,6 @@
   </table>
 </div>
 
----
 
 <h3>
   <img src="./gif/itachi.gif" width="70" alt="itachi" align="absmiddle" />
