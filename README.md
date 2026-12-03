@@ -16,12 +16,12 @@
        style="border: none; border-collapse: collapse;">
   <tr>
     <td align="center" valign="middle">
-  <img src="gif/bat-transparent.gif" alt="" width="80" />
+  <img src="gif/bat-transparent.gif" alt="" width="70" />
   <br />
 <img
   src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif"
   alt="Campfire"
-  height="50"
+  height="45"
 />
 </td>
 
@@ -35,7 +35,7 @@
           </td>
 
   <td align="center" valign="middle" style="border: none;">
-            <h2> <img src="./gif/ezgif.com-crop%20(1).gif" width="100" alt="dragon" align="absmiddle" /> ⚔️ 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ <img src="./gif/ezgif.com-rotate.gif" width="100" alt="dragon" align="absmiddle" /></h2>
+            <h2> <img src="./gif/ezgif.com-crop%20(1).gif" width="90" alt="dragon" align="absmiddle" /> ⚔️ 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ <img src="./gif/ezgif.com-rotate.gif" width="90" alt="dragon" align="absmiddle" /></h2>
             <strong>💻 Software Developer</strong>
             <p>Building things, breaking things, and learning every day.</p>
             <p><strong>CODE · LEARN · AI</strong></p>
@@ -46,12 +46,12 @@
 
   <td align="center" style="border: none;">
    <td align="center" valign="middle">
-  <img src="gif/bat-transparent.gif" alt="" width="80" />
+  <img src="gif/bat-transparent.gif" alt="" width="70" />
   <br />
 <img
   src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif"
   alt="Campfire"
-  height="50"
+  height="45"
 />
     </td>
   </tr>
