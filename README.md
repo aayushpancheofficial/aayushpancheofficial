@@ -35,7 +35,7 @@
           </td>
 
   <td align="center" valign="middle" style="border: none;">
-            <h2>꧁༒Aayush༒꧂</h2>
+            <h2> <img src="./gif/ezgif.com-crop%20(1).gif" width="100" alt="dragon" align="absmiddle" /> ⚔️ 𝒜𝒶𝓎𝓊𝓈𝒽 ⚔️ <img src="./gif/ezgif.com-rotate.gif" width="100" alt="dragon" align="absmiddle" /></h2>
             <strong>💻 Software Developer</strong>
             <p>Building things, breaking things, and learning every day.</p>
             <p><strong>CODE · LEARN · AI</strong></p>
@@ -60,8 +60,10 @@
 </div>
 
 
-### About Me
-
+<h3>
+  <img src="./gif/itachi.gif" width="80" alt="dragon" align="absmiddle" /> 
+  About Me
+</h3>
 <img align="right" width="220" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
 
 - Currently living in Raipur, Chhattisgarh
