@@ -1,6 +1,6 @@
 <!--- Banner --->
 <p align="center">
- <img width="480" height="181" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
+ <img width="700" height="281" alt="aayush-github-banner" src="https://github.com/user-attachments/assets/205bac92-52f9-4dac-857c-0e3580b35237" />
 </p>
 
 <!--- Profile Card --->
