@@ -72,7 +72,7 @@
 - Interested in creative coding, animations, and building cool projects
 - Sharing my learning journey and growing through real-world projects
 - Dreaming big, learning every day, and building something meaningful.
-sanoodledesign_ssspin.io_1796290785-ezgif.com-crop.gif
+ 
 <h3>
   <img src="./gif/zenksu.gif" width="60" alt="dragon" align="absmiddle" /> 
 🎯 𝒞𝓊𝓇𝓇𝑒𝓃𝓉 𝐹𝑜𝒸𝓊𝓈 & 𝒱𝒾𝒷𝑒𝓈
