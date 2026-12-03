@@ -13,15 +13,15 @@
 </div>
 
 <p align="center">
-  <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="145" align="left" />
-  <img src="https://github.com/user-attachments/assets/dcbbc82e-c7e4-44b8-bba9-9069b592b80a" alt="side-gif" width="210" align="right" />
+  <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" width="150" align="left" />
+  <img src="https://github.com/user-attachments/assets/dcbbc82e-c7e4-44b8-bba9-9069b592b80a" alt="side-gif" width="260" align="right" />
   <br />
-  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="32" align="absmiddle" />
+  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="30" align="absmiddle" />
   <strong>💻 Software Developer</strong>
-  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="32" align="absmiddle" />
-  <br /><br />
-  Building things, breaking things, and learning every day.
-  <br /><br />
+  <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="30" align="absmiddle" />
+  <br />
+  <sub>Building things, breaking things, and learning every day.</sub>
+  <br />
   <strong>CODE · LEARN · AI</strong>
 </p>
 
