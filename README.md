@@ -28,7 +28,7 @@
         <p>Building things, breaking things, and learning every day.</p>
         <p><strong>CODE · LEARN · AI</strong></p>
       </td>
-      <td align="center" valign="middle" width="350">
+      <td align="center" valign="middle" width="300">
         <img src="https://github.com/user-attachments/assets/c326d278-b014-402c-a3e5-2aa7ecae02c2" alt="side-gif" hight="280" />
       </td>
     </tr>
