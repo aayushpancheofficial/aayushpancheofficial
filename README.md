@@ -28,8 +28,8 @@
         <p>Building things, breaking things, and learning every day.</p>
         <p><strong>CODE · LEARN · AI</strong></p>
       </td>
-      <td align="center" valign="middle" width="200">
-        <img src="https://github.com/user-attachments/assets/dcbbc82e-c7e4-44b8-bba9-9069b592b80a" alt="side-gif" width="180" />
+      <td align="center" valign="middle" width="350">
+        <img src="https://github.com/user-attachments/assets/c326d278-b014-402c-a3e5-2aa7ecae02c2" alt="side-gif" hight="280" />
       </td>
     </tr>
   </table>
@@ -40,6 +40,7 @@
   &nbsp; ✨ 𝒜𝒷𝑜𝓊𝓉 𝑀𝑒 ✨
 </h3>
 
+---
 <img align="right" width="210" alt="declutter-motivation" src="https://github.com/user-attachments/assets/d3076ed2-06b4-4523-b9e3-e1442f6fca6a" />
 
 - Currently living in Raipur, Chhattisgarh
@@ -54,6 +55,7 @@
   &nbsp; 🎯 𝒞𝓊𝓇𝓇𝑒𝓃𝓉 𝐹𝑜𝒸𝓊𝓈 & 𝒱𝒾𝒷𝑒𝓈
 </h3>
 
+---
 - **Building:** Full-Stack MERN Applications & Interactive UIs
 - **Practicing:** Data Structures & Algorithms (DSA) in C++
 - **Exploring:** Generative AI, NLP & Creative Web Animations
