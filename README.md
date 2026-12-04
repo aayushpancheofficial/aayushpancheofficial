@@ -15,11 +15,11 @@
         <img src="gif/Animated%20Chibi%20Coder%20Typing%20Sequence.gif" alt="Animated chibi coder" height="200" />
       </td>
       <td align="center" valign="middle" width="440">
-        <h3>
-          <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
-          &nbsp; ⚔️ 𝓘 𝓪𝓶 𝓐𝓪𝔂𝓾𝓼𝓱 ⚔️ &nbsp;
+        <h2>
+          <img src="./gif/ezgif.com-crop%20(1).gif" width="55" alt="dragon" align="absmiddle" />
+          &nbsp; ⚔️ 𝓘 𝓪𝓶 𝓐𝓪𝔂𝓾𝓼𝓱 ⚔️ &nbsp; 
           <img src="./gif/ezgif.com-rotate.gif" width="55" alt="dragon" align="absmiddle" />
-        </h3>
+        </h2>
         <h4>
           <img src="https://media.tenor.com/nlSUMUN4EZsAAAAi/campfire.gif" alt="Campfire" height="32" align="absmiddle" />
           &nbsp; 💻 Software Developer &nbsp;
