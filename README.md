@@ -16,7 +16,7 @@
       </td>
       <td align="center" valign="middle" width="440">
         <h3>
-          <img src="./gif/ezgif.com-crop%20(1).gif" width="55" alt="dragon" align="absmiddle" />
+          <img src="./gif/ezgif.com-crop%20(1).gif" width="85" alt="dragon" align="absmiddle" />
           &nbsp; ⚔️ 𝓘 𝓪𝓶 𝓐𝓪𝔂𝓾𝓼𝓱 ⚔️ &nbsp;
           <img src="./gif/ezgif.com-rotate.gif" width="55" alt="dragon" align="absmiddle" />
         </h3>
