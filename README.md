@@ -91,6 +91,17 @@
 </div>
 
 ---
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/iam_aayush03/)
+
+<br/>
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/iam_aayush03?theme=dark&font=Lora&ext=heatmap)
+
+</div>
+
+---
 
 <p align="center">
   <img src="./gif/under-construction.gif" alt="Under construction" />
